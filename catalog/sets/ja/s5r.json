@@ -1,0 +1,5397 @@
+{
+  "formatVersion": "1.1",
+  "set": {
+    "id": "ja/s5r",
+    "code": "s5r",
+    "language": "ja",
+    "name": "連撃マスター",
+    "series": "剣と盾",
+    "releaseDate": "2021-01-22",
+    "cardCount": {
+      "official": 70,
+      "total": 91
+    },
+    "externalIds": {
+      "tcgdex": "S5R"
+    },
+    "provenance": {
+      "source": "tcgdex",
+      "retrievedAt": "2026-12-12",
+      "confidence": "high"
+    }
+  },
+  "cards": [
+    {
+      "id": "ja/s5r/001",
+      "number": "001",
+      "name": "マダツボミ",
+      "cardGroup": "intl/swsh5/1",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 50,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        69
+      ],
+      "rarity": "common",
+      "illustrator": "Sekio",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ベノムショック",
+          "cost": [
+            "colorless"
+          ],
+          "damage": "10+",
+          "text": "相手のバトルポケモンがどくなら、40ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-001"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/001/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/002",
+      "number": "002",
+      "name": "ウツドン",
+      "cardGroup": "intl/swsh5/2",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 80,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        70
+      ],
+      "evolvesFrom": "マダツボミ",
+      "rarity": "common",
+      "illustrator": "Shibuzoh.",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "きけんなねんえき",
+          "text": "自分の番に、このカードを手札から出して進化させたとき、1回使える。相手のバトルポケモンをどくとやけどにする。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "つるのムチ",
+          "cost": [
+            "grass",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "40"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-002"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/002/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/003",
+      "number": "003",
+      "name": "ウツボット",
+      "cardGroup": "intl/swsh5/3",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage2"
+      ],
+      "hp": 150,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        71
+      ],
+      "evolvesFrom": "ウツドン",
+      "rarity": "uncommon",
+      "illustrator": "Tika Matsuno",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "パニックバイン",
+          "cost": [
+            "grass"
+          ],
+          "damage": "40",
+          "text": "相手のバトルポケモンをこんらんにする。次の相手の番、このワザを受けたポケモンは、にげられない。"
+        },
+        {
+          "name": "ソーラービーム",
+          "cost": [
+            "grass",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "120"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 3,
+      "externalIds": {
+        "tcgdex": "S5R-003"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/003/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/004",
+      "number": "004",
+      "name": "コロトックV",
+      "cardGroup": "intl/swsh5/6",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 180,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        402
+      ],
+      "rarity": "double-rare",
+      "illustrator": "Satoshi Shirai",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "エキサイトステージ",
+          "text": "自分の番に1回使える。自分の手札が3枚になるように、山札を引く。このポケモンがバトル場にいるなら、4枚になるように引く。この番、すでに別の「エキサイトステージ」を使っていたなら、この特性は使えない。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "シザークロス",
+          "cost": [
+            "grass",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "80+",
+          "text": "コインを1回投げオモテなら、80ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-004"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/004/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/005",
+      "number": "005",
+      "name": "チェリンボ",
+      "cardGroup": "intl/swsh5/7",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 50,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        420
+      ],
+      "rarity": "common",
+      "illustrator": "Akira Komayama",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "このは",
+          "cost": [
+            "grass"
+          ],
+          "damage": "10"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-005"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/005/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/006",
+      "number": "006",
+      "name": "チェリム",
+      "cardGroup": "intl/swsh5/8",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 80,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        421
+      ],
+      "evolvesFrom": "チェリンボ",
+      "rarity": "rare",
+      "illustrator": "Mina Nakai",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "はるらんまん",
+          "text": "自分の番に何回でも使える。自分の手札から[草]エネルギーを1枚選び、自分のポケモン（「ルールを持つポケモン」をのぞく）につける。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "タネばくだん",
+          "cost": [
+            "grass",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "70"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-006"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/006/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/007",
+      "number": "007",
+      "name": "マスキッパ",
+      "cardGroup": "intl/swsh5/9",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 110,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        455
+      ],
+      "rarity": "common",
+      "illustrator": "AKIRA EGAWA",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "かじりつく",
+          "cost": [
+            "colorless",
+            "colorless"
+          ],
+          "damage": "30",
+          "text": "次の相手の番、このワザを受けたポケモンは、にげられない。"
+        },
+        {
+          "name": "さんれんのムチ",
+          "cost": [
+            "grass",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "60×",
+          "text": "コインを3回投げ、オモテの数×60ダメージ。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-007"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/007/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/008",
+      "number": "008",
+      "name": "カリキリ",
+      "cardGroup": "intl/swsh5/14",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 60,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        753
+      ],
+      "rarity": "common",
+      "illustrator": "Yukiko Baba",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "れんぞくスラッシュ",
+          "cost": [
+            "grass"
+          ],
+          "damage": "20×",
+          "text": "ウラが出るまでコインを投げ、オモテの数×20ダメージ。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-008"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/008/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/009",
+      "number": "009",
+      "name": "ラランテス",
+      "cardGroup": "intl/swsh5/15",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 120,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        754
+      ],
+      "evolvesFrom": "カリキリ",
+      "rarity": "uncommon",
+      "illustrator": "Anesaki Dynamic",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "リーフドレイン",
+          "cost": [
+            "grass"
+          ],
+          "damage": "30",
+          "text": "このポケモンのHPを「30」回復する。"
+        },
+        {
+          "name": "ソーラーカッター",
+          "cost": [
+            "grass",
+            "colorless"
+          ],
+          "damage": "70"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-009"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/009/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/010",
+      "number": "010",
+      "name": "カプ・ブルル",
+      "cardGroup": "intl/swsh5/16",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 130,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        787
+      ],
+      "rarity": "rare",
+      "illustrator": "Ryota Murayama",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "つきとばす",
+          "cost": [
+            "grass"
+          ],
+          "damage": "20",
+          "text": "相手のバトルポケモンをベンチポケモンと入れ替える。［バトル場に出すポケモンは相手が選ぶ。］"
+        },
+        {
+          "name": "しぜんのさばき",
+          "cost": [
+            "grass",
+            "grass",
+            "colorless"
+          ],
+          "damage": "80+",
+          "text": "のぞむなら、このポケモンについているエネルギーを、すべてトラッシュする。その場合、80ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-010"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/010/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/011",
+      "number": "011",
+      "name": "サッチムシ",
+      "cardGroup": "intl/swsh5/17",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 50,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        824
+      ],
+      "rarity": "common",
+      "illustrator": "Masakazu Fukuda",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ふむ",
+          "cost": [
+            "colorless"
+          ],
+          "damage": "10"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-011"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/011/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/012",
+      "number": "012",
+      "name": "ビクティニV",
+      "cardGroup": "intl/swsh5/21",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 190,
+      "types": [
+        "fire"
+      ],
+      "species": [
+        494
+      ],
+      "rarity": "double-rare",
+      "illustrator": "Kagemaru Himeno",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "Vバレット",
+          "cost": [
+            "fire"
+          ],
+          "damage": "10+",
+          "text": "相手のバトルポケモンが「ポケモンV」なら、50ダメージ追加。"
+        },
+        {
+          "name": "フレアシュート",
+          "cost": [
+            "fire",
+            "colorless"
+          ],
+          "damage": "120",
+          "text": "このポケモンについているエネルギーを、すべてトラッシュする。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-012"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/012/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/013",
+      "number": "013",
+      "name": "ビクティニVMAX",
+      "cardGroup": "intl/swsh5/22",
+      "supertype": "pokemon",
+      "subtypes": [
+        "vmax"
+      ],
+      "hp": 310,
+      "types": [
+        "fire"
+      ],
+      "species": [
+        494
+      ],
+      "evolvesFrom": "ビクティニV",
+      "rarity": "triple-rare",
+      "illustrator": "PLANETA Mochizuki",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ひろがるほのお",
+          "cost": [
+            "colorless"
+          ],
+          "text": "自分のトラッシュから[炎]エネルギーを3枚まで選び、自分のポケモンに好きなようにつける。"
+        },
+        {
+          "name": "ダイビクトリー",
+          "cost": [
+            "fire",
+            "colorless"
+          ],
+          "damage": "100+",
+          "text": "相手のバトルポケモンが「ポケモンV」なら、120ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-013"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/013/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/014",
+      "number": "014",
+      "name": "クイタラン",
+      "cardGroup": "intl/swsh5/26",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 120,
+      "types": [
+        "fire"
+      ],
+      "species": [
+        631
+      ],
+      "rarity": "common",
+      "illustrator": "Miki Tanaka",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ほのお",
+          "cost": [
+            "fire"
+          ],
+          "damage": "20"
+        },
+        {
+          "name": "ベロベロバーナー",
+          "cost": [
+            "colorless",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "70",
+          "text": "コインを2回投げ、オモテの数ぶん、相手のバトルポケモンについているエネルギーを選び、トラッシュする。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-014"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/014/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/015",
+      "number": "015",
+      "name": "ヤクデ",
+      "cardGroup": "intl/swsh5/29",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 70,
+      "types": [
+        "fire"
+      ],
+      "species": [
+        850
+      ],
+      "rarity": "common",
+      "illustrator": "Yuka Morii",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "やきこがす",
+          "cost": [
+            "fire",
+            "colorless"
+          ],
+          "damage": "20",
+          "text": "相手のバトルポケモンをやけどにする。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-015"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/015/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/016",
+      "number": "016",
+      "name": "マルヤクデ",
+      "cardGroup": "intl/swsh5/30",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 130,
+      "types": [
+        "fire"
+      ],
+      "species": [
+        851
+      ],
+      "evolvesFrom": "ヤクデ",
+      "rarity": "uncommon",
+      "illustrator": "Souichirou Gunjima",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "オーバーヒーター",
+          "text": "このポケモンがいるかぎり、相手のやけどのポケモンは、ポケモンチェックのときに投げるコインがオモテでも、やけどは回復しない。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "バーストインフェルノ",
+          "cost": [
+            "fire",
+            "fire",
+            "fire",
+            "colorless"
+          ],
+          "damage": "130",
+          "text": "相手のバトルポケモンをやけどにする。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-016"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/016/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/017",
+      "number": "017",
+      "name": "タッツー",
+      "cardGroup": "intl/swsh5/31",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 60,
+      "types": [
+        "water"
+      ],
+      "species": [
+        116
+      ],
+      "rarity": "common",
+      "illustrator": "Anesaki Dynamic",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "えんまく",
+          "cost": [
+            "water"
+          ],
+          "damage": "10",
+          "text": "次の相手の番、このワザを受けたポケモンがワザを使うとき、相手はコインを1回投げる。ウラならそのワザは失敗。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-017"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/017/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/018",
+      "number": "018",
+      "name": "シードラ",
+      "cardGroup": "intl/swsh5/32",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 90,
+      "types": [
+        "water"
+      ],
+      "species": [
+        117
+      ],
+      "evolvesFrom": "タッツー",
+      "rarity": "uncommon",
+      "illustrator": "0313",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "みずでっぽう",
+          "cost": [
+            "water"
+          ],
+          "damage": "40"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-018"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/018/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/019",
+      "number": "019",
+      "name": "キングドラ",
+      "cardGroup": "intl/swsh5/33",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage2"
+      ],
+      "hp": 150,
+      "types": [
+        "water"
+      ],
+      "species": [
+        230
+      ],
+      "evolvesFrom": "シードラ",
+      "rarity": "rare",
+      "illustrator": "kawayoo",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "かいていのぬし",
+          "text": "自分のバトルポケモンが、相手のポケモンからワザのダメージを受けてきぜつするたび、1回使える。きぜつしたポケモンについている[水]エネルギーを好きなだけ選び、このポケモンにつけ替える。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "アクアバースト",
+          "cost": [
+            "water"
+          ],
+          "damage": "40×",
+          "text": "このポケモンについている[水]エネルギーの数×40ダメージ。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-019"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/019/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/020",
+      "number": "020",
+      "name": "ガラル バリヤード",
+      "cardGroup": "intl/swsh5/34",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 80,
+      "types": [
+        "water"
+      ],
+      "species": [
+        122
+      ],
+      "rarity": "common",
+      "illustrator": "kodama",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "はたく",
+          "cost": [
+            "water"
+          ],
+          "damage": "10"
+        },
+        {
+          "name": "さぐりあてる",
+          "cost": [
+            "colorless",
+            "colorless"
+          ],
+          "text": "自分の山札からグッズを1枚選び、相手に見せて、手札に加える。そして山札を切る。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-020"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/020/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/021",
+      "number": "021",
+      "name": "ガラル バリコオル",
+      "cardGroup": "intl/swsh5/35",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 110,
+      "types": [
+        "water"
+      ],
+      "species": [
+        866
+      ],
+      "evolvesFrom": "ガラル バリヤード",
+      "rarity": "uncommon",
+      "illustrator": "HYOGONOSUKE",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ボールジャグリング",
+          "cost": [
+            "colorless",
+            "colorless"
+          ],
+          "damage": "10+",
+          "text": "自分の手札から名前に「ボール」とつくグッズを好きなだけトラッシュし、その枚数×40ダメージ追加。"
+        },
+        {
+          "name": "フロストスマッシュ",
+          "cost": [
+            "water",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "80"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-021"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/021/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/022",
+      "number": "022",
+      "name": "テッポウオ",
+      "cardGroup": "intl/swsh5/36",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 60,
+      "types": [
+        "water"
+      ],
+      "species": [
+        223
+      ],
+      "rarity": "common",
+      "illustrator": "HYOGONOSUKE",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "みずでっぽう",
+          "cost": [
+            "water"
+          ],
+          "damage": "10"
+        },
+        {
+          "name": "するどいひれ",
+          "cost": [
+            "colorless",
+            "colorless"
+          ],
+          "damage": "20"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-022"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/022/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/023",
+      "number": "023",
+      "name": "オクタン",
+      "cardGroup": "intl/swsh5/37",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 110,
+      "types": [
+        "water"
+      ],
+      "species": [
+        224
+      ],
+      "evolvesFrom": "テッポウオ",
+      "rarity": "rare",
+      "illustrator": "Souichirou Gunjima",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "れんげきサーチ",
+          "text": "自分の番に1回使える。自分の山札から「れんげき」のカードを1枚選び、相手に見せて、手札に加える。そして山札を切る。この番、すでに別の「れんげきサーチ」を使っていたなら、この特性は使えない。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "たきのぼり",
+          "cost": [
+            "water",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "50"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-023"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/023/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/024",
+      "number": "024",
+      "name": "ヘイガニ",
+      "cardGroup": "intl/swsh5/38",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 70,
+      "types": [
+        "water"
+      ],
+      "species": [
+        341
+      ],
+      "rarity": "common",
+      "illustrator": "chibi",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "バブルこうせん",
+          "cost": [
+            "water",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "30",
+          "text": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-024"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/024/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/025",
+      "number": "025",
+      "name": "シザリガー",
+      "cardGroup": "intl/swsh5/39",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 130,
+      "types": [
+        "water"
+      ],
+      "species": [
+        342
+      ],
+      "evolvesFrom": "ヘイガニ",
+      "rarity": "common",
+      "illustrator": "Hasegawa Saki",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "はたきおとす",
+          "cost": [
+            "water",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "60",
+          "text": "相手の手札からオモテを見ないで1枚選び、トラッシュする。"
+        },
+        {
+          "name": "クラブハンマー",
+          "cost": [
+            "water",
+            "water",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "140"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 3,
+      "externalIds": {
+        "tcgdex": "S5R-025"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/025/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/026",
+      "number": "026",
+      "name": "エンペルトV",
+      "cardGroup": "intl/swsh5/40",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 210,
+      "types": [
+        "water"
+      ],
+      "species": [
+        395
+      ],
+      "rarity": "double-rare",
+      "illustrator": "Ayaka Yoshida",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "エンペラーアイ",
+          "text": "このポケモンがバトル場にいるかぎり、相手の場のたねポケモン（「ルールを持つポケモン」をのぞく）の特性は、すべてなくなる。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "らせんぎり",
+          "cost": [
+            "water",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "130",
+          "text": "このポケモンについているエネルギーを1個選び、ベンチポケモンにつけ替える。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-026"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/026/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/027",
+      "number": "027",
+      "name": "プルリル",
+      "cardGroup": "intl/swsh5/41",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 80,
+      "types": [
+        "water"
+      ],
+      "species": [
+        592
+      ],
+      "rarity": "common",
+      "illustrator": "miki kudo",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "じこさいせい",
+          "cost": [
+            "colorless"
+          ],
+          "text": "このポケモンについているエネルギーを1個選び、トラッシュする。このポケモンのHPを、すべて回復する。"
+        },
+        {
+          "name": "みずかけ",
+          "cost": [
+            "water"
+          ],
+          "damage": "10"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-027"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/027/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/028",
+      "number": "028",
+      "name": "ブルンゲル",
+      "cardGroup": "intl/swsh5/42",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 120,
+      "types": [
+        "water"
+      ],
+      "species": [
+        593
+      ],
+      "evolvesFrom": "プルリル",
+      "rarity": "uncommon",
+      "illustrator": "Tomokazu Komiya",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "よどみにしずめる",
+          "cost": [
+            "water",
+            "water"
+          ],
+          "damage": "10×",
+          "text": "自分のトラッシュにある[水]エネルギーの枚数×10ダメージ。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 3,
+      "externalIds": {
+        "tcgdex": "S5R-028"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/028/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/029",
+      "number": "029",
+      "name": "ハギギシリ",
+      "cardGroup": "intl/swsh5/43",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 110,
+      "types": [
+        "water"
+      ],
+      "species": [
+        779
+      ],
+      "rarity": "common",
+      "illustrator": "Misa Tsutsui",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "かみつく",
+          "cost": [
+            "colorless"
+          ],
+          "damage": "20"
+        },
+        {
+          "name": "なみのり",
+          "cost": [
+            "water",
+            "water",
+            "colorless"
+          ],
+          "damage": "110"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-029"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/029/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/030",
+      "number": "030",
+      "name": "コリンク",
+      "cardGroup": "intl/swsh5/46",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 60,
+      "types": [
+        "lightning"
+      ],
+      "species": [
+        403
+      ],
+      "rarity": "common",
+      "illustrator": "sowsow",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "うしろげり",
+          "cost": [
+            "lightning"
+          ],
+          "damage": "20"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-030"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/030/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/031",
+      "number": "031",
+      "name": "ルクシオ",
+      "cardGroup": "intl/swsh5/47",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 80,
+      "types": [
+        "lightning"
+      ],
+      "species": [
+        404
+      ],
+      "evolvesFrom": "コリンク",
+      "rarity": "uncommon",
+      "illustrator": "Megumi Higuchi",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ジャンプキック",
+          "cost": [
+            "lightning"
+          ],
+          "text": "相手のポケモン1匹に、30ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+        },
+        {
+          "name": "ヘッドボルト",
+          "cost": [
+            "lightning",
+            "colorless"
+          ],
+          "damage": "50"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-031"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/031/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/032",
+      "number": "032",
+      "name": "レントラー",
+      "cardGroup": "intl/swsh5/48",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage2"
+      ],
+      "hp": 150,
+      "types": [
+        "lightning"
+      ],
+      "species": [
+        405
+      ],
+      "evolvesFrom": "ルクシオ",
+      "rarity": "rare",
+      "illustrator": "Kazuma Koda",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "エレキステップ",
+          "cost": [
+            "lightning"
+          ],
+          "text": "相手のポケモン1匹に、40ダメージ。このポケモンをベンチポケモンと入れ替える。［ベンチは弱点・抵抗力を計算しない。］"
+        },
+        {
+          "name": "スカービート",
+          "cost": [
+            "lightning",
+            "colorless"
+          ],
+          "damage": "100+",
+          "text": "相手のバトルポケモンにダメカンがのっているなら、100ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-032"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/032/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/033",
+      "number": "033",
+      "name": "パチリス",
+      "cardGroup": "intl/swsh5/49",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 70,
+      "types": [
+        "lightning"
+      ],
+      "species": [
+        417
+      ],
+      "rarity": "common",
+      "illustrator": "Naoyo Kimura",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ともだちをさがす",
+          "cost": [
+            "colorless"
+          ],
+          "text": "自分の山札からポケモンを1枚選び、相手に見せて、手札に加える。そして山札を切る。"
+        },
+        {
+          "name": "かじる",
+          "cost": [
+            "colorless",
+            "colorless"
+          ],
+          "damage": "30"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-033"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/033/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/034",
+      "number": "034",
+      "name": "ヤジロン",
+      "cardGroup": "intl/swsh5/57",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 60,
+      "types": [
+        "psychic"
+      ],
+      "species": [
+        343
+      ],
+      "rarity": "common",
+      "illustrator": "sui",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "じばく",
+          "cost": [
+            "psychic",
+            "colorless"
+          ],
+          "damage": "60",
+          "text": "このポケモンにも60ダメージ。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "darkness",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-034"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/034/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/035",
+      "number": "035",
+      "name": "ネンドール",
+      "cardGroup": "intl/swsh5/58",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 120,
+      "types": [
+        "psychic"
+      ],
+      "species": [
+        344
+      ],
+      "evolvesFrom": "ヤジロン",
+      "rarity": "uncommon",
+      "illustrator": "Shibuzoh.",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "パワーシェア",
+          "cost": [
+            "colorless"
+          ],
+          "text": "自分の場のポケモンについているエネルギーの数が、相手の場のポケモンについているエネルギーの数と同じになるまで、自分のトラッシュから[超]エネルギーを選び、自分のポケモンに好きなようにつける。"
+        },
+        {
+          "name": "サイコショット",
+          "cost": [
+            "psychic",
+            "psychic",
+            "colorless"
+          ],
+          "damage": "100"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "darkness",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-035"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/035/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/036",
+      "number": "036",
+      "name": "ネクロズマV",
+      "cardGroup": "intl/swsh5/63",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 220,
+      "types": [
+        "psychic"
+      ],
+      "species": [
+        800
+      ],
+      "rarity": "double-rare",
+      "illustrator": "PLANETA Tsuji",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "プリズムレイ",
+          "cost": [
+            "psychic"
+          ],
+          "damage": "20",
+          "text": "相手のベンチポケモン2匹にも、それぞれ20ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+        },
+        {
+          "name": "スペシャルレーザー",
+          "cost": [
+            "psychic",
+            "psychic",
+            "colorless"
+          ],
+          "damage": "100+",
+          "text": "このポケモンに特殊エネルギーがついているなら、120ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "darkness",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 3,
+      "externalIds": {
+        "tcgdex": "S5R-036"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/036/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/037",
+      "number": "037",
+      "name": "レドームシ",
+      "cardGroup": "intl/swsh5/64",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 70,
+      "types": [
+        "psychic"
+      ],
+      "species": [
+        825
+      ],
+      "evolvesFrom": "サッチムシ",
+      "rarity": "uncommon",
+      "illustrator": "Midori Harada",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "レーダー",
+          "cost": [
+            "psychic"
+          ],
+          "text": "自分の山札を上から4枚見て、好きな順番に入れ替えて、山札の上にもどす。"
+        },
+        {
+          "name": "ぶつかる",
+          "cost": [
+            "colorless",
+            "colorless"
+          ],
+          "damage": "20"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "darkness",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-037"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/037/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/038",
+      "number": "038",
+      "name": "イオルブ",
+      "cardGroup": "intl/swsh5/65",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage2"
+      ],
+      "hp": 110,
+      "types": [
+        "psychic"
+      ],
+      "species": [
+        826
+      ],
+      "evolvesFrom": "レドームシ",
+      "rarity": "rare",
+      "illustrator": "Mizue",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "エボルコントロール",
+          "cost": [
+            "colorless"
+          ],
+          "text": "このポケモンについているエネルギーの数ぶんまで、自分の山札から2進化ポケモン（「イオルブ」をのぞく）を選び、ベンチに出す。そして山札を切る。"
+        },
+        {
+          "name": "しねんのずつき",
+          "cost": [
+            "psychic",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "120"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "darkness",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-038"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/038/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/039",
+      "number": "039",
+      "name": "イワーク",
+      "cardGroup": "intl/swsh5/68",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 110,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        95
+      ],
+      "rarity": "common",
+      "illustrator": "Naoyo Kimura",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "いわおとし",
+          "cost": [
+            "colorless",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "60"
+        },
+        {
+          "name": "がんせきタックル",
+          "cost": [
+            "fighting",
+            "colorless",
+            "colorless",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "170",
+          "text": "このポケモンにも60ダメージ。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 4,
+      "externalIds": {
+        "tcgdex": "S5R-039"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/039/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/040",
+      "number": "040",
+      "name": "カラカラ",
+      "cardGroup": "intl/swsh5/69",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 70,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        104
+      ],
+      "rarity": "common",
+      "illustrator": "You Iribi",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "たたく",
+          "cost": [
+            "fighting"
+          ],
+          "damage": "10"
+        },
+        {
+          "name": "ずつき",
+          "cost": [
+            "fighting",
+            "colorless"
+          ],
+          "damage": "30"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-040"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/040/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/041",
+      "number": "041",
+      "name": "ガラガラ",
+      "cardGroup": "intl/swsh5/70",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 110,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        105
+      ],
+      "evolvesFrom": "カラカラ",
+      "rarity": "uncommon",
+      "illustrator": "Narumi Sato",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "カブトアーマー",
+          "text": "このポケモンが受けるワザのダメージは「-30」される。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "ホネブーメラン",
+          "cost": [
+            "fighting",
+            "colorless"
+          ],
+          "damage": "90×",
+          "text": "コインを2回投げ、オモテの数×90ダメージ。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-041"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/041/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/042",
+      "number": "042",
+      "name": "ドッコラー",
+      "cardGroup": "intl/swsh5/73",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 80,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        532
+      ],
+      "rarity": "common",
+      "illustrator": "Mina Nakai",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "はたく",
+          "cost": [
+            "colorless",
+            "colorless"
+          ],
+          "damage": "20"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-042"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/042/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/043",
+      "number": "043",
+      "name": "ドテッコツ",
+      "cardGroup": "intl/swsh5/74",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 100,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        533
+      ],
+      "evolvesFrom": "ドッコラー",
+      "rarity": "common",
+      "illustrator": "Uta",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "はたく",
+          "cost": [
+            "colorless",
+            "colorless"
+          ],
+          "damage": "30"
+        },
+        {
+          "name": "ぶちかます",
+          "cost": [
+            "fighting",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "60"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 3,
+      "externalIds": {
+        "tcgdex": "S5R-043"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/043/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/044",
+      "number": "044",
+      "name": "ローブシン",
+      "cardGroup": "intl/swsh5/75",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage2"
+      ],
+      "hp": 160,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        534
+      ],
+      "evolvesFrom": "ドテッコツ",
+      "rarity": "uncommon",
+      "illustrator": "Miki Tanaka",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ハンマープレッシャー",
+          "cost": [
+            "fighting",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "90",
+          "text": "次の相手の番、このワザを受けた進化ポケモンは、ワザが使えない。"
+        },
+        {
+          "name": "メガトンパンチ",
+          "cost": [
+            "fighting",
+            "fighting",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "150"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 3,
+      "externalIds": {
+        "tcgdex": "S5R-044"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/044/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/045",
+      "number": "045",
+      "name": "コジョフー",
+      "cardGroup": "intl/swsh5/76",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 60,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        619
+      ],
+      "rarity": "common",
+      "illustrator": "NC Empire",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "にどづき",
+          "cost": [
+            "fighting",
+            "colorless"
+          ],
+          "damage": "30×",
+          "text": "コインを2回投げ、オモテの数×30ダメージ。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-045"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/045/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/046",
+      "number": "046",
+      "name": "コジョンド",
+      "cardGroup": "intl/swsh5/77",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 90,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        620
+      ],
+      "evolvesFrom": "コジョフー",
+      "rarity": "uncommon",
+      "illustrator": "Taira Akitsu",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "はたく",
+          "cost": [
+            "colorless"
+          ],
+          "damage": "20"
+        },
+        {
+          "name": "スピニングウィップ",
+          "cost": [
+            "fighting",
+            "colorless"
+          ],
+          "damage": "90",
+          "text": "相手のバトルポケモンをこんらんにする。このポケモンと、ついているすべてのカードを、自分の山札にもどして切る。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-046"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/046/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/047",
+      "number": "047",
+      "name": "スナヘビ",
+      "cardGroup": "intl/swsh5/81",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 80,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        843
+      ],
+      "rarity": "common",
+      "illustrator": "Atsuko Nishida",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "しっぽではたく",
+          "cost": [
+            "fighting"
+          ],
+          "damage": "10"
+        },
+        {
+          "name": "マッドショット",
+          "cost": [
+            "fighting",
+            "fighting",
+            "colorless"
+          ],
+          "damage": "60"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-047"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/047/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/048",
+      "number": "048",
+      "name": "サダイジャ",
+      "cardGroup": "intl/swsh5/82",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 130,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        844
+      ],
+      "evolvesFrom": "スナヘビ",
+      "rarity": "rare",
+      "illustrator": "hatachu",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "すなたいほう",
+          "cost": [
+            "fighting"
+          ],
+          "damage": "60×",
+          "text": "自分の山札を上から6枚トラッシュし、その中にある[闘]エネルギーの枚数×60ダメージ。"
+        },
+        {
+          "name": "ロケットずつき",
+          "cost": [
+            "fighting",
+            "fighting",
+            "colorless"
+          ],
+          "damage": "120"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 3,
+      "externalIds": {
+        "tcgdex": "S5R-048"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/048/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/049",
+      "number": "049",
+      "name": "タイレーツ",
+      "cardGroup": "intl/swsh5/83",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 110,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        870
+      ],
+      "rarity": "uncommon",
+      "illustrator": "Hasuno",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "れんげきのじん",
+          "cost": [
+            "fighting",
+            "colorless"
+          ],
+          "damage": "20×",
+          "text": "自分の場の「れんげき」のポケモンの数×20ダメージ。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-049"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/049/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/050",
+      "number": "050",
+      "name": "れんげきウーラオスV",
+      "cardGroup": "intl/swsh5/87",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 220,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        892
+      ],
+      "rarity": "double-rare",
+      "illustrator": "PLANETA Mochizuki",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ひるがえす",
+          "cost": [
+            "fighting"
+          ],
+          "damage": "30",
+          "text": "のぞむなら、このポケモンをベンチポケモンと入れ替える。"
+        },
+        {
+          "name": "ひゃくれつラッシュ",
+          "cost": [
+            "fighting",
+            "fighting",
+            "colorless"
+          ],
+          "damage": "150"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-050"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/050/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/051",
+      "number": "051",
+      "name": "れんげきウーラオスVMAX",
+      "cardGroup": "intl/swsh5/88",
+      "supertype": "pokemon",
+      "subtypes": [
+        "vmax"
+      ],
+      "hp": 330,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        892
+      ],
+      "evolvesFrom": "れんげきウーラオスV",
+      "rarity": "triple-rare",
+      "illustrator": "PLANETA Tsuji",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "しっぷうづき",
+          "cost": [
+            "fighting"
+          ],
+          "damage": "30+",
+          "text": "この番、このポケモンがベンチからバトル場に出ていたなら、120ダメージ追加。"
+        },
+        {
+          "name": "キョダイレンゲキ",
+          "cost": [
+            "fighting",
+            "fighting",
+            "colorless"
+          ],
+          "text": "このポケモンについているエネルギーをすべてトラッシュし、相手のポケモン2匹に、それぞれ120ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-051"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/051/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/052",
+      "number": "052",
+      "name": "ハガネール",
+      "cardGroup": "intl/swsh5/99",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 190,
+      "types": [
+        "metal"
+      ],
+      "species": [
+        208
+      ],
+      "evolvesFrom": "イワーク",
+      "rarity": "rare",
+      "illustrator": "NC Empire",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "こうてつスイング",
+          "cost": [
+            "colorless",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "80×",
+          "text": "コインを2回投げ、オモテの数×80ダメージ。"
+        },
+        {
+          "name": "ヘビーインパクト",
+          "cost": [
+            "metal",
+            "metal",
+            "metal",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "200"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 4,
+      "externalIds": {
+        "tcgdex": "S5R-052"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/052/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/053",
+      "number": "053",
+      "name": "コマタナ",
+      "cardGroup": "intl/swsh5/103",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 60,
+      "types": [
+        "metal"
+      ],
+      "species": [
+        624
+      ],
+      "rarity": "common",
+      "illustrator": "otumami",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "つるぎのまい",
+          "cost": [
+            "colorless"
+          ],
+          "text": "次の自分の番、このポケモンの「きりさく」のダメージは「+70」される。"
+        },
+        {
+          "name": "きりさく",
+          "cost": [
+            "metal"
+          ],
+          "damage": "10"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-053"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/053/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/054",
+      "number": "054",
+      "name": "キリキザン",
+      "cardGroup": "intl/swsh5/104",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 110,
+      "types": [
+        "metal"
+      ],
+      "species": [
+        625
+      ],
+      "evolvesFrom": "コマタナ",
+      "rarity": "common",
+      "illustrator": "tetsuya koizumi",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "きりさく",
+          "cost": [
+            "colorless"
+          ],
+          "damage": "30"
+        },
+        {
+          "name": "はがねぎり",
+          "cost": [
+            "metal",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "90+",
+          "text": "相手のバトルポケモンが[鋼]ポケモンなら、90ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-054"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/054/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/055",
+      "number": "055",
+      "name": "アーマーガアV",
+      "cardGroup": "intl/swsh5/109",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 210,
+      "types": [
+        "metal"
+      ],
+      "species": [
+        823
+      ],
+      "rarity": "double-rare",
+      "illustrator": "PLANETA Mochizuki",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "わしづかみ",
+          "cost": [
+            "metal"
+          ],
+          "damage": "30",
+          "text": "次の相手の番、このワザを受けたポケモンは、にげられない。"
+        },
+        {
+          "name": "スカイハリケーン",
+          "cost": [
+            "metal",
+            "metal",
+            "colorless"
+          ],
+          "damage": "190",
+          "text": "次の自分の番、このポケモンは「スカイハリケーン」が使えない。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-055"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/055/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/056",
+      "number": "056",
+      "name": "アーマーガアVMAX",
+      "cardGroup": "intl/swsh5/110",
+      "supertype": "pokemon",
+      "subtypes": [
+        "vmax"
+      ],
+      "hp": 320,
+      "types": [
+        "metal"
+      ],
+      "species": [
+        823
+      ],
+      "evolvesFrom": "アーマーガアV",
+      "rarity": "triple-rare",
+      "illustrator": "PLANETA Mochizuki",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "ラスターボディ",
+          "text": "このポケモンは、相手のポケモンから特性の効果を受けない。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "キョダイハリケーン",
+          "cost": [
+            "metal",
+            "metal",
+            "colorless"
+          ],
+          "damage": "240",
+          "text": "次の自分の番、このポケモンは「キョダイハリケーン」が使えない。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 0,
+      "externalIds": {
+        "tcgdex": "S5R-056"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/056/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/057",
+      "number": "057",
+      "name": "ニャルマー",
+      "cardGroup": "intl/swsh5/115",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 60,
+      "types": [
+        "colorless"
+      ],
+      "species": [
+        431
+      ],
+      "rarity": "common",
+      "illustrator": "Shigenori Negishi",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ねこキック",
+          "cost": [
+            "colorless"
+          ],
+          "damage": "10"
+        },
+        {
+          "name": "ツメできりさく",
+          "cost": [
+            "colorless",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "40"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-057"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/057/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/058",
+      "number": "058",
+      "name": "ブニャット",
+      "cardGroup": "intl/swsh5/116",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 120,
+      "types": [
+        "colorless"
+      ],
+      "species": [
+        432
+      ],
+      "evolvesFrom": "ニャルマー",
+      "rarity": "common",
+      "illustrator": "Akira Komayama",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ねこびより",
+          "cost": [
+            "colorless"
+          ],
+          "text": "自分の山札を3枚引く。その後、このポケモンをねむりにする。"
+        },
+        {
+          "name": "ツメできりさく",
+          "cost": [
+            "colorless",
+            "colorless",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "120"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 3,
+      "externalIds": {
+        "tcgdex": "S5R-058"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/058/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/059",
+      "number": "059",
+      "name": "バッフロン",
+      "cardGroup": "intl/swsh5/118",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 120,
+      "types": [
+        "colorless"
+      ],
+      "species": [
+        626
+      ],
+      "rarity": "common",
+      "illustrator": "nagimiso",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "そうしょく",
+          "text": "このポケモンが使うワザの、相手の[草]ポケモンへのダメージは「+60」される。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "アフロブレイク",
+          "cost": [
+            "colorless",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "120",
+          "text": "このポケモンにも30ダメージ。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-059"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/059/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/060",
+      "number": "060",
+      "name": "イエッサン",
+      "cardGroup": "intl/swsh5/120",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 90,
+      "types": [
+        "colorless"
+      ],
+      "species": [
+        876
+      ],
+      "rarity": "common",
+      "illustrator": "Saya Tsuruta",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "もってくる",
+          "cost": [
+            "colorless"
+          ],
+          "text": "自分の山札を2枚引く。"
+        },
+        {
+          "name": "ハンドキネシス",
+          "cost": [
+            "colorless",
+            "colorless"
+          ],
+          "damage": "10×",
+          "text": "自分の手札の枚数×10ダメージ。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-060"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/060/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/061",
+      "number": "061",
+      "name": "うねりの扇",
+      "supertype": "trainer",
+      "subtypes": [
+        "item"
+      ],
+      "rarity": "uncommon",
+      "illustrator": "sadaji",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-061"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/061/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/062",
+      "number": "062",
+      "name": "エネルギーリサイクル",
+      "supertype": "trainer",
+      "subtypes": [
+        "item"
+      ],
+      "rarity": "uncommon",
+      "illustrator": "Toyste Beach",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-062"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/062/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/063",
+      "number": "063",
+      "name": "レベルボール",
+      "supertype": "trainer",
+      "subtypes": [
+        "item"
+      ],
+      "rarity": "uncommon",
+      "illustrator": "Ryo Ueda",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-063"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/063/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/064",
+      "number": "064",
+      "name": "ツールジャマー",
+      "cardGroup": "intl/swsh5/136",
+      "supertype": "trainer",
+      "subtypes": [
+        "tool"
+      ],
+      "rarity": "uncommon",
+      "illustrator": "inose yukie",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-064"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/064/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/065",
+      "number": "065",
+      "name": "れんげきの巻物 渦の巻",
+      "supertype": "trainer",
+      "subtypes": [
+        "tool"
+      ],
+      "rarity": "uncommon",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "うずむそう",
+          "cost": [
+            "fighting",
+            "colorless",
+            "colorless"
+          ],
+          "text": "相手のポケモン全員に、それぞれ30ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+        }
+      ],
+      "externalIds": {
+        "tcgdex": "S5R-065"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/065/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/066",
+      "number": "066",
+      "name": "コルニの気合い",
+      "cardGroup": "intl/swsh5/128",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "uncommon",
+      "illustrator": "kirisAki",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-066"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/066/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/067",
+      "number": "067",
+      "name": "マスタード れんげきのかた",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "uncommon",
+      "illustrator": "Naoki Saito",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-067"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/067/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/068",
+      "number": "068",
+      "name": "モミ",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "uncommon",
+      "illustrator": "Ken Sugimori",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-068"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/068/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/069",
+      "number": "069",
+      "name": "みずの塔",
+      "supertype": "trainer",
+      "subtypes": [
+        "stadium"
+      ],
+      "rarity": "uncommon",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-069"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/069/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/070",
+      "number": "070",
+      "name": "れんげきエネルギー",
+      "supertype": "energy",
+      "subtypes": [
+        "special-energy"
+      ],
+      "rarity": "uncommon",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-070"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/070/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/071",
+      "number": "071",
+      "name": "コロトックV",
+      "cardGroup": "intl/swsh5/142",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 180,
+      "types": [
+        "grass"
+      ],
+      "species": [
+        402
+      ],
+      "rarity": "ultra-rare",
+      "illustrator": "Satoshi Shirai",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "エキサイトステージ",
+          "text": "自分の番に1回使える。自分の手札が3枚になるように、山札を引く。このポケモンがバトル場にいるなら、4枚になるように引く。この番、すでに別の「エキサイトステージ」を使っていたなら、この特性は使えない。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "シザークロス",
+          "cost": [
+            "grass",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "80+",
+          "text": "コインを1回投げオモテなら、80ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-071"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/071/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/072",
+      "number": "072",
+      "name": "ビクティニV",
+      "cardGroup": "intl/swsh5/144",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 190,
+      "types": [
+        "fire"
+      ],
+      "species": [
+        494
+      ],
+      "rarity": "ultra-rare",
+      "illustrator": "Saki Hayashiro",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "Vバレット",
+          "cost": [
+            "fire"
+          ],
+          "damage": "10+",
+          "text": "相手のバトルポケモンが「ポケモンV」なら、50ダメージ追加。"
+        },
+        {
+          "name": "フレアシュート",
+          "cost": [
+            "fire",
+            "colorless"
+          ],
+          "damage": "120",
+          "text": "このポケモンについているエネルギーを、すべてトラッシュする。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-072"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/072/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/073",
+      "number": "073",
+      "name": "エンペルトV",
+      "cardGroup": "intl/swsh5/145",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 210,
+      "types": [
+        "water"
+      ],
+      "species": [
+        395
+      ],
+      "rarity": "ultra-rare",
+      "illustrator": "Ayaka Yoshida",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "エンペラーアイ",
+          "text": "このポケモンがバトル場にいるかぎり、相手の場のたねポケモン（「ルールを持つポケモン」をのぞく）の特性は、すべてなくなる。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "らせんぎり",
+          "cost": [
+            "water",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "130",
+          "text": "このポケモンについているエネルギーを1個選び、ベンチポケモンにつけ替える。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-073"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/073/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/074",
+      "number": "074",
+      "name": "エンペルトV",
+      "cardGroup": "intl/swsh5/146",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 210,
+      "types": [
+        "water"
+      ],
+      "species": [
+        395
+      ],
+      "rarity": "ultra-rare",
+      "illustrator": "chibi",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "エンペラーアイ",
+          "text": "このポケモンがバトル場にいるかぎり、相手の場のたねポケモン（「ルールを持つポケモン」をのぞく）の特性は、すべてなくなる。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "らせんぎり",
+          "cost": [
+            "water",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "130",
+          "text": "このポケモンについているエネルギーを1個選び、ベンチポケモンにつけ替える。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-074"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/074/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/075",
+      "number": "075",
+      "name": "ネクロズマV",
+      "cardGroup": "intl/swsh5/149",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 220,
+      "types": [
+        "psychic"
+      ],
+      "species": [
+        800
+      ],
+      "rarity": "ultra-rare",
+      "illustrator": "PLANETA Tsuji",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "プリズムレイ",
+          "cost": [
+            "psychic"
+          ],
+          "damage": "20",
+          "text": "相手のベンチポケモン2匹にも、それぞれ20ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+        },
+        {
+          "name": "スペシャルレーザー",
+          "cost": [
+            "psychic",
+            "psychic",
+            "colorless"
+          ],
+          "damage": "100+",
+          "text": "このポケモンに特殊エネルギーがついているなら、120ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "darkness",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 3,
+      "externalIds": {
+        "tcgdex": "S5R-075"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/075/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/076",
+      "number": "076",
+      "name": "れんげきウーラオスV",
+      "cardGroup": "intl/swsh5/152",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 220,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        892
+      ],
+      "rarity": "ultra-rare",
+      "illustrator": "PLANETA Mochizuki",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ひるがえす",
+          "cost": [
+            "fighting"
+          ],
+          "damage": "30",
+          "text": "のぞむなら、このポケモンをベンチポケモンと入れ替える。"
+        },
+        {
+          "name": "ひゃくれつラッシュ",
+          "cost": [
+            "fighting",
+            "fighting",
+            "colorless"
+          ],
+          "damage": "150"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-076"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/076/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/077",
+      "number": "077",
+      "name": "れんげきウーラオスV",
+      "cardGroup": "intl/swsh5/153",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 220,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        892
+      ],
+      "rarity": "ultra-rare",
+      "illustrator": "Ryota Murayama",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ひるがえす",
+          "cost": [
+            "fighting"
+          ],
+          "damage": "30",
+          "text": "のぞむなら、このポケモンをベンチポケモンと入れ替える。"
+        },
+        {
+          "name": "ひゃくれつラッシュ",
+          "cost": [
+            "fighting",
+            "fighting",
+            "colorless"
+          ],
+          "damage": "150"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-077"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/077/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/078",
+      "number": "078",
+      "name": "アーマーガアV",
+      "cardGroup": "intl/swsh5/156",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic",
+        "v"
+      ],
+      "hp": 210,
+      "types": [
+        "metal"
+      ],
+      "species": [
+        823
+      ],
+      "rarity": "ultra-rare",
+      "illustrator": "PLANETA Mochizuki",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "わしづかみ",
+          "cost": [
+            "metal"
+          ],
+          "damage": "30",
+          "text": "次の相手の番、このワザを受けたポケモンは、にげられない。"
+        },
+        {
+          "name": "スカイハリケーン",
+          "cost": [
+            "metal",
+            "metal",
+            "colorless"
+          ],
+          "damage": "190",
+          "text": "次の自分の番、このポケモンは「スカイハリケーン」が使えない。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "S5R-078"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/078/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/079",
+      "number": "079",
+      "name": "コルニの気合い",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "ultra-rare",
+      "illustrator": "Taira Akitsu",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-079"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/079/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/080",
+      "number": "080",
+      "name": "マスタード れんげきのかた",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "ultra-rare",
+      "illustrator": "Naoki Saito",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-080"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/080/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/081",
+      "number": "081",
+      "name": "モミ",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "ultra-rare",
+      "illustrator": "Yuu Nishida",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-081"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/081/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/082",
+      "number": "082",
+      "name": "ビクティニVMAX",
+      "cardGroup": "intl/swsh5/165",
+      "supertype": "pokemon",
+      "subtypes": [
+        "vmax"
+      ],
+      "hp": 310,
+      "types": [
+        "fire"
+      ],
+      "species": [
+        494
+      ],
+      "evolvesFrom": "ビクティニV",
+      "rarity": "secret-rare",
+      "illustrator": "PLANETA Mochizuki",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "ひろがるほのお",
+          "cost": [
+            "colorless"
+          ],
+          "text": "自分のトラッシュから[炎]エネルギーを3枚まで選び、自分のポケモンに好きなようにつける。"
+        },
+        {
+          "name": "ダイビクトリー",
+          "cost": [
+            "fire",
+            "colorless"
+          ],
+          "damage": "100+",
+          "text": "相手のバトルポケモンが「ポケモンV」なら、120ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-082"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/082/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/083",
+      "number": "083",
+      "name": "れんげきウーラオスVMAX",
+      "cardGroup": "intl/swsh5/169",
+      "supertype": "pokemon",
+      "subtypes": [
+        "vmax"
+      ],
+      "hp": 330,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        892
+      ],
+      "evolvesFrom": "れんげきウーラオスV",
+      "rarity": "secret-rare",
+      "illustrator": "PLANETA Tsuji",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "しっぷうづき",
+          "cost": [
+            "fighting"
+          ],
+          "damage": "30+",
+          "text": "この番、このポケモンがベンチからバトル場に出ていたなら、120ダメージ追加。"
+        },
+        {
+          "name": "キョダイレンゲキ",
+          "cost": [
+            "fighting",
+            "fighting",
+            "colorless"
+          ],
+          "text": "このポケモンについているエネルギーをすべてトラッシュし、相手のポケモン2匹に、それぞれ120ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-083"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/083/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/084",
+      "number": "084",
+      "name": "れんげきウーラオスVMAX",
+      "cardGroup": "intl/swsh5/170",
+      "supertype": "pokemon",
+      "subtypes": [
+        "vmax"
+      ],
+      "hp": 330,
+      "types": [
+        "fighting"
+      ],
+      "species": [
+        892
+      ],
+      "evolvesFrom": "れんげきウーラオスV",
+      "rarity": "secret-rare",
+      "illustrator": "KIYOTAKA OSHIYAMA",
+      "regulationMark": "E",
+      "attacks": [
+        {
+          "name": "しっぷうづき",
+          "cost": [
+            "fighting"
+          ],
+          "damage": "30+",
+          "text": "この番、このポケモンがベンチからバトル場に出ていたなら、120ダメージ追加。"
+        },
+        {
+          "name": "キョダイレンゲキ",
+          "cost": [
+            "fighting",
+            "fighting",
+            "colorless"
+          ],
+          "text": "このポケモンについているエネルギーをすべてトラッシュし、相手のポケモン2匹に、それぞれ120ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-084"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/084/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/085",
+      "number": "085",
+      "name": "アーマーガアVMAX",
+      "cardGroup": "intl/swsh5/171",
+      "supertype": "pokemon",
+      "subtypes": [
+        "vmax"
+      ],
+      "hp": 320,
+      "types": [
+        "metal"
+      ],
+      "species": [
+        823
+      ],
+      "evolvesFrom": "アーマーガアV",
+      "rarity": "secret-rare",
+      "illustrator": "PLANETA Mochizuki",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "ラスターボディ",
+          "text": "このポケモンは、相手のポケモンから特性の効果を受けない。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "キョダイハリケーン",
+          "cost": [
+            "metal",
+            "metal",
+            "colorless"
+          ],
+          "damage": "240",
+          "text": "次の自分の番、このポケモンは「キョダイハリケーン」が使えない。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 0,
+      "externalIds": {
+        "tcgdex": "S5R-085"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/085/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/086",
+      "number": "086",
+      "name": "コルニの気合い",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "secret-rare",
+      "illustrator": "Taira Akitsu",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-086"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/086/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/087",
+      "number": "087",
+      "name": "マスタード れんげきのかた",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "secret-rare",
+      "illustrator": "Naoki Saito",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-087"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/087/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/088",
+      "number": "088",
+      "name": "モミ",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "secret-rare",
+      "illustrator": "Yuu Nishida",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-088"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/088/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/089",
+      "number": "089",
+      "name": "オクタン",
+      "cardGroup": "intl/swsh5/178",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 110,
+      "types": [
+        "water"
+      ],
+      "species": [
+        224
+      ],
+      "evolvesFrom": "テッポウオ",
+      "rarity": "secret-rare",
+      "illustrator": "PLANETA Mochizuki",
+      "regulationMark": "E",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "れんげきサーチ",
+          "text": "自分の番に1回使える。自分の山札から「れんげき」のカードを1枚選び、相手に見せて、手札に加える。そして山札を切る。この番、すでに別の「れんげきサーチ」を使っていたなら、この特性は使えない。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "たきのぼり",
+          "cost": [
+            "water",
+            "colorless",
+            "colorless"
+          ],
+          "damage": "50"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "S5R-089"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/089/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/s5r/090",
+      "number": "090",
+      "name": "レベルボール",
+      "supertype": "trainer",
+      "subtypes": [
+        "item"
+      ],
+      "rarity": "secret-rare",
+      "illustrator": "Ryo Ueda",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-090"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/090/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/s5r/091",
+      "number": "091",
+      "name": "れんげきエネルギー",
+      "supertype": "energy",
+      "subtypes": [
+        "special-energy"
+      ],
+      "rarity": "secret-rare",
+      "regulationMark": "E",
+      "externalIds": {
+        "tcgdex": "S5R-091"
+      },
+      "prints": [
+        {
+          "id": "ja/s5r/091/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    }
+  ]
+}

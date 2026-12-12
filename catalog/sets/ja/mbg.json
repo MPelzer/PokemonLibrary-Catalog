@@ -1,0 +1,982 @@
+{
+  "formatVersion": "1.1",
+  "set": {
+    "id": "ja/mbg",
+    "code": "mbg",
+    "language": "ja",
+    "name": "スターターセットMEGA メガゲンガーex",
+    "series": "ポケモンカードゲーム MEGA",
+    "releaseDate": "2025-09-05",
+    "cardCount": {
+      "official": 21,
+      "total": 22
+    },
+    "externalIds": {
+      "tcgdex": "MBG"
+    },
+    "provenance": {
+      "source": "tcgdex",
+      "retrievedAt": "2026-12-12",
+      "confidence": "high"
+    }
+  },
+  "cards": [
+    {
+      "id": "ja/mbg/001",
+      "number": "001",
+      "name": "ゴース",
+      "cardGroup": "intl/me02/054",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 70,
+      "types": [
+        "darkness"
+      ],
+      "species": [
+        92
+      ],
+      "rarity": "none",
+      "illustrator": "Saboteri",
+      "regulationMark": "I",
+      "attacks": [
+        {
+          "name": "ちょっとうらむ",
+          "cost": [
+            "darkness"
+          ],
+          "damage": "10"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "MBG-001"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/001/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/mbg/002",
+      "number": "002",
+      "name": "ゴースト",
+      "cardGroup": "intl/me02/055",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 100,
+      "types": [
+        "darkness"
+      ],
+      "species": [
+        93
+      ],
+      "evolvesFrom": "ゴース",
+      "rarity": "none",
+      "illustrator": "Rianti Hidayat",
+      "regulationMark": "I",
+      "attacks": [
+        {
+          "name": "ホロウショット",
+          "cost": [
+            "darkness"
+          ],
+          "damage": "40"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "MBG-002"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/002/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/mbg/003",
+      "number": "003",
+      "name": "メガゲンガーex",
+      "cardGroup": "intl/me02/056",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage2",
+        "ex-upper"
+      ],
+      "hp": 350,
+      "types": [
+        "darkness"
+      ],
+      "species": [
+        94
+      ],
+      "evolvesFrom": "ゴースト",
+      "rarity": "none",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "I",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "かげかくし",
+          "text": "このポケモンがいるかぎり、自分の{D}ポケモンが、相手の「ポケモンex」からワザのダメージを受けてきぜつしたとき、とられるサイドは1枚少なくなる。この特性の効果は重ならない。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "ヴォイドゲイル",
+          "cost": [
+            "darkness",
+            "darkness"
+          ],
+          "damage": "230",
+          "text": "このポケモンについているエネルギーを1個選び、ベンチポケモンにつけ替える。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "MBG-003"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/003/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/mbg/004",
+      "number": "004",
+      "name": "ヤミカラス",
+      "cardGroup": "intl/me02/057",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 60,
+      "types": [
+        "darkness"
+      ],
+      "species": [
+        198
+      ],
+      "rarity": "none",
+      "illustrator": "Tomokazu Komiya",
+      "regulationMark": "I",
+      "attacks": [
+        {
+          "name": "おそいかかる",
+          "cost": [
+            "darkness"
+          ],
+          "damage": "10+",
+          "text": "コインを1回投げオモテなら、20ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "MBG-004"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/004/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/mbg/005",
+      "number": "005",
+      "name": "ドンカラス",
+      "cardGroup": "intl/me02/058",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 130,
+      "types": [
+        "darkness"
+      ],
+      "species": [
+        430
+      ],
+      "evolvesFrom": "ヤミカラス",
+      "rarity": "none",
+      "illustrator": "Anesaki Dynamic",
+      "regulationMark": "I",
+      "attacks": [
+        {
+          "name": "やみのかぜ",
+          "cost": [
+            "darkness"
+          ],
+          "damage": "30"
+        },
+        {
+          "name": "スナイプフェザー",
+          "cost": [
+            "darkness",
+            "darkness",
+            "colorless"
+          ],
+          "text": "このポケモンについているエネルギーを2個トラッシュし、相手のポケモン1匹に、120ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "MBG-005"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/005/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/mbg/006",
+      "number": "006",
+      "name": "ヤミラミ",
+      "cardGroup": "intl/me02/059",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 80,
+      "types": [
+        "darkness"
+      ],
+      "species": [
+        302
+      ],
+      "rarity": "none",
+      "illustrator": "osare",
+      "regulationMark": "I",
+      "attacks": [
+        {
+          "name": "いきりクロー",
+          "cost": [
+            "darkness"
+          ],
+          "damage": "20+",
+          "text": "自分のベンチに{D}タイプの2進化ポケモンがいるなら、70ダメージ追加。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "MBG-006"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/006/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/mbg/007",
+      "number": "007",
+      "name": "アブソル",
+      "cardGroup": "intl/me02/063",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 110,
+      "types": [
+        "darkness"
+      ],
+      "species": [
+        359
+      ],
+      "rarity": "none",
+      "illustrator": "Takumi Wada",
+      "regulationMark": "I",
+      "attacks": [
+        {
+          "name": "ひきつける",
+          "cost": [
+            "colorless"
+          ],
+          "text": "自分の山札を2枚引く。"
+        },
+        {
+          "name": "ダークカッター",
+          "cost": [
+            "darkness",
+            "colorless"
+          ],
+          "damage": "60"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "MBG-007"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/007/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/mbg/008",
+      "number": "008",
+      "name": "ムゲンダイナ",
+      "cardGroup": "intl/me02/069",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 150,
+      "types": [
+        "darkness"
+      ],
+      "species": [
+        890
+      ],
+      "rarity": "none",
+      "illustrator": "akagi",
+      "regulationMark": "I",
+      "attacks": [
+        {
+          "name": "たたきこわす",
+          "cost": [
+            "darkness",
+            "darkness"
+          ],
+          "damage": "50",
+          "text": "場に出ているスタジアムをトラッシュする。"
+        },
+        {
+          "name": "パワーラッシュ",
+          "cost": [
+            "darkness",
+            "darkness",
+            "darkness"
+          ],
+          "damage": "130",
+          "text": "コインを1回投げウラなら、次の自分の番、このポケモンはワザが使えない。"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 2,
+      "externalIds": {
+        "tcgdex": "MBG-008"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/008/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/mbg/009",
+      "number": "009",
+      "name": "シャリタツ",
+      "cardGroup": "intl/sv06/131",
+      "supertype": "pokemon",
+      "subtypes": [
+        "basic"
+      ],
+      "hp": 70,
+      "types": [
+        "dragon"
+      ],
+      "species": [
+        978
+      ],
+      "rarity": "none",
+      "illustrator": "Jerky",
+      "regulationMark": "H",
+      "abilities": [
+        {
+          "kind": "ability",
+          "name": "きゃくよせ",
+          "text": "このポケモンがバトル場にいるなら、自分の番に1回使える。自分の山札を上から6枚見て、その中からサポートを1枚選び、相手に見せて、手札に加える。残りのカードは山札にもどして切る。"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "なみのり",
+          "cost": [
+            "fire",
+            "water"
+          ],
+          "damage": "50"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "MBG-009"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/009/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "ja/mbg/010",
+      "number": "010",
+      "name": "なかよしポフィン",
+      "cardGroup": "intl/me02/091",
+      "supertype": "trainer",
+      "subtypes": [
+        "item"
+      ],
+      "rarity": "none",
+      "illustrator": "AYUMI ODASHIMA",
+      "regulationMark": "H",
+      "externalIds": {
+        "tcgdex": "MBG-010"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/010/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/mbg/011",
+      "number": "011",
+      "name": "ハイパーボール",
+      "supertype": "trainer",
+      "subtypes": [
+        "item"
+      ],
+      "rarity": "none",
+      "illustrator": "Ayaka Yoshida",
+      "regulationMark": "I",
+      "externalIds": {
+        "tcgdex": "MBG-011"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/011/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/mbg/012",
+      "number": "012",
+      "name": "ふしぎなアメ",
+      "supertype": "trainer",
+      "subtypes": [
+        "item"
+      ],
+      "rarity": "none",
+      "illustrator": "Studio Bora Inc.",
+      "regulationMark": "I",
+      "externalIds": {
+        "tcgdex": "MBG-012"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/012/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/mbg/013",
+      "number": "013",
+      "name": "プライムキャッチャー",
+      "supertype": "trainer",
+      "subtypes": [
+        "item"
+      ],
+      "rarity": "none",
+      "illustrator": "Toyste Beach",
+      "regulationMark": "H",
+      "externalIds": {
+        "tcgdex": "MBG-013"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/013/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/mbg/014",
+      "number": "014",
+      "name": "ポケモンいれかえ",
+      "supertype": "trainer",
+      "subtypes": [
+        "item"
+      ],
+      "rarity": "none",
+      "illustrator": "Studio Bora Inc.",
+      "regulationMark": "I",
+      "externalIds": {
+        "tcgdex": "MBG-014"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/014/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/mbg/015",
+      "number": "015",
+      "name": "メガシグナル",
+      "supertype": "trainer",
+      "subtypes": [
+        "item"
+      ],
+      "rarity": "none",
+      "illustrator": "inose yukie",
+      "regulationMark": "I",
+      "externalIds": {
+        "tcgdex": "MBG-015"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/015/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/mbg/016",
+      "number": "016",
+      "name": "夜のタンカ",
+      "supertype": "trainer",
+      "subtypes": [
+        "item"
+      ],
+      "rarity": "none",
+      "illustrator": "Toyste Beach",
+      "regulationMark": "H",
+      "externalIds": {
+        "tcgdex": "MBG-016"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/016/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/mbg/017",
+      "number": "017",
+      "name": "パンクメット",
+      "supertype": "trainer",
+      "subtypes": [
+        "tool"
+      ],
+      "rarity": "none",
+      "illustrator": "Studio Bora Inc.",
+      "regulationMark": "I",
+      "externalIds": {
+        "tcgdex": "MBG-017"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/017/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/mbg/018",
+      "number": "018",
+      "name": "ふうせん",
+      "supertype": "trainer",
+      "subtypes": [
+        "tool"
+      ],
+      "rarity": "none",
+      "illustrator": "Studio Bora Inc.",
+      "regulationMark": "I",
+      "externalIds": {
+        "tcgdex": "MBG-018"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/018/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/mbg/019",
+      "number": "019",
+      "name": "アイリスの闘志",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "none",
+      "illustrator": "yuu",
+      "regulationMark": "I",
+      "externalIds": {
+        "tcgdex": "MBG-019"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/019/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/mbg/020",
+      "number": "020",
+      "name": "ボスの指令",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "none",
+      "illustrator": "NC Empire",
+      "regulationMark": "I",
+      "externalIds": {
+        "tcgdex": "MBG-020"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/020/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "ja/mbg/021",
+      "number": "021",
+      "name": "リーリエの決心",
+      "cardGroup": "intl/me02/129",
+      "supertype": "trainer",
+      "subtypes": [
+        "supporter"
+      ],
+      "rarity": "none",
+      "illustrator": "Atsushi Furusawa",
+      "regulationMark": "I",
+      "externalIds": {
+        "tcgdex": "MBG-021"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/021/normal",
+          "finish": "normal"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "id": "ja/mbg/022",
+      "number": "022",
+      "name": "ゴースト",
+      "cardGroup": "intl/mep/027",
+      "supertype": "pokemon",
+      "subtypes": [
+        "stage1"
+      ],
+      "hp": 100,
+      "types": [
+        "darkness"
+      ],
+      "species": [
+        93
+      ],
+      "evolvesFrom": "ゴース",
+      "rarity": "none",
+      "illustrator": "Arai Kiriko",
+      "regulationMark": "I",
+      "attacks": [
+        {
+          "name": "ホロウショット",
+          "cost": [
+            "darkness"
+          ],
+          "damage": "40"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": 1,
+      "externalIds": {
+        "tcgdex": "MBG-022"
+      },
+      "prints": [
+        {
+          "id": "ja/mbg/022/holo",
+          "finish": "holo"
+        }
+      ],
+      "provenance": {
+        "source": "tcgdex",
+        "retrievedAt": "2026-12-12",
+        "confidence": "high"
+      },
+      "fieldProvenance": {
+        "cardGroup": {
+          "source": "catalog-pipeline",
+          "retrievedAt": "2026-12-12",
+          "confidence": "high"
+        }
+      }
+    }
+  ]
+}
